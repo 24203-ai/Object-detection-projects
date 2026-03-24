@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+cvzone
+filterpy
+scipy
+scikit-image
+matplotlib

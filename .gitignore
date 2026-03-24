@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.DS_Store
+Thumbs.db
+
+# Keep masks and overlay graphics in the repo, but leave large local assets out of Git.
+assets/videos/
+models/*.pt
